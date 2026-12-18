@@ -9,12 +9,12 @@ This project uses the following open-source packages:
 | Package | Repository |
 |---|---|
 | [DataServiceTyped](https://github.com/leifstout/dataServiceTyped) | Leif Stout |
-| [EnumList](https://github.com/Sleitnick/enum-list) | Sleitnick |
+| [EnumList](https://github.com/Sleitnick/RbxUtil) | Sleitnick |
 | [Fusion](https://github.com/dphfox/Fusion) | Fusion |
 | [TopbarPlus](https://github.com/1ForeverHD/TopbarPlus) | ForeverHD |
 | [Replica](https://github.com/MadStudioRoblox/Replica) | MadStudioRoblox |
-| [Signal](https://github.com/Sleitnick/signal) | Sleitnick |
-| [Trove](https://github.com/Sleitnick/trove) | Sleitnick |
+| [Signal](https://github.com/Sleitnick/RbxUtil) | Sleitnick |
+| [Trove](https://github.com/Sleitnick/RbxUtil) | Sleitnick |
 | [QuickNet](https://github.com/breadboardengineer1234/QuickNet) | breadboardengineer1234 |
 
 ## Custom Modules
